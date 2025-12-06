@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Gerenciar Pessoa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Gerenciar Pessoa</h1>
+    <form id="formPessoa">
+      <div class="form-group">
+        <label for="idDocumento">ID Documento:</label>
+        <input type="text" id="idDocumento" required>
+        <button type="button" onclick="buscarPessoa()">Buscar</button>
+      </div>
+
+      <div class="form-group">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome">
+      </div>
+
+      <div class="form-group">
+        <label for="telefone">Telefone:</label>
+        <input type="text" id="telefone">
+      </div>
+
+      <div class="form-group">
+        <label for="tipoPessoa">Tipo Pessoa:</label>
+        <select id="tipoPessoa">
+          <option value="F">Física</option>
+          <option value="J">Jurídica</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email:</label>
+        <input type="email" id="email">
+      </div>
+
+      <button class="btn-salvar" type="button" onclick="salvarPessoa()">Salvar</button>
+      <button class="btn-excluir" type="button" onclick="excluirPessoa()">Excluir</button>
+    </form>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
